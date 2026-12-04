@@ -3,7 +3,7 @@
 ## Repository Metadata
 - **Type**: Library
 - **Language(s)**: C#
-- **Framework(s)**: .NET 9.0
+- **Framework(s)**: .NET 10.0
 - **Database**: None
 
 ## Purpose & Context
@@ -60,8 +60,8 @@ Implements HTML-to-PDF conversion using the Jint engine with security constraint
 ## Installation & Setup
 
 ### Prerequisites
-- **.NET 9.0 SDK** or later
-- **GeeksCoreLibrary** v5.3.2508.1 or compatible
+- **.NET 10.0 SDK** or later
+- **GeeksCoreLibrary** v5.4.2611.1 or compatible
 - **Jint** v4.2.2 (automatically installed)
 
 ### Installation
